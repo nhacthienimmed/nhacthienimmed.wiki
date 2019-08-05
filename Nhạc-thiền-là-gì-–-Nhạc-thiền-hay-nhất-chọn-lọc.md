@@ -1,0 +1,5 @@
+Nhạc thiền không còn là một khái niệm xa lạ nhưng nó chưa thực sự phổ biến trên toàn thế giới, bởi có vẻ nó không thuộc phong cách của số đông là giới trẻ hiện đại. Nhưng với những người theo Phật, người tập Yoga hay những người đơn giản là muốn tịnh tâm sau những vất vả của cuộc sống họ tìm đến [nhạc thiền ](https://nghenhacthien.com/), nó giống như một liều thuốc an thần hiệu quả. Vậy lợi ích của nhạc thiền và cách lựa chọn những bài nhạc để lắng nghe hàng ngày như thế nào, chúng ta hãy cùng tìm hiểu bài viết dưới đây.
+
+[Nhạc thiền là gì?](https://nghenhacthien.com/nhac-thien-la-gi-nhac-thien-hay-nhat-chon-loc/)
+
+Hãy theo dõi và ủng hộ chúng tôi: [Youtube](https://www.youtube.com/channel/UC07y8NHmjRM2dtLNzKUknxQ) - [Facebook](https://facebook.com/NHẠC-THIỀN-IMMED-2230619250308716) - [Twitter](https://twitter.com/nhacthienimmed) - [Linkedin](https://www.linkedin.com/in/nguy%E1%BB%85n-t%C3%BA-quy%C3%AAn-64384718a/)
